@@ -7,7 +7,7 @@ COPY . .
 ENV VITE_API_URL=/api
 RUN npm run build:frontend
 
-FROM nginx:stable-alpine@sha256:3bc3836dc0be3b811f238210360bf8e7ca8a2d0effdae46160bf1f3578710051
+FROM nginx:stable-alpine@sha256:8eb04fe3b385090e9aa02961f77398ad09b6bf33ab07f6669a5bb7acce22c0d3
 # nginx 1.30.7 (fixes CVE-2026-121810, -123007, -123633). Also apply Alpine security fixes released after the pinned digest (CI gates on fixable
 # CRITICAL CVEs; Dependabot moves the digest forward weekly).
 RUN apk upgrade --no-cache
